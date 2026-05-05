@@ -27,7 +27,7 @@
 
 ## 📌 Table of Contents
 
-- [Live App Demo](#-live-app-demo)
+- [ App Demo](#-app-demo)
 - [Dataset Overview](#-dataset-overview)
 - [Model Results](#-model-results)
 - [Project Structure](#-project-structure)
@@ -40,13 +40,7 @@
 
 ---
 
-## 🎬 Live App Demo
-
-<div align="center">
-
-![App Demo](https://raw.githubusercontent.com/Abhinxvsharma/Sentiment-Analysis-Project/main/app_demo.png)
-
-*Real-time sentiment prediction — type any movie review and get instant results with confidence score!*
+## 🎬  Features
 
 </div>
 
